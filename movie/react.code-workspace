@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../react"
+		},
+		{
+			"path": "../New folder (2)"
+		},
+		{
+			"path": "../New folder/gallery"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "project",
+		"java.project.sourcePaths": []
+	}
+}
